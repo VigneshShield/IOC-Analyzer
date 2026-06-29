@@ -1,0 +1,5 @@
+IOC,Type,Threat,Severity,MITRE,Recommendation
+192.168.1.100,IP,Botnet C2,High,T1071,Isolate endpoint immediately
+evil.com,Domain,Phishing,High,T1566,Block the domain
+abcd1234,Hash,Ransomware,Critical,T1486,Remove infected host
+8.8.8.8,IP,Known Malware C2,High,T1071,Investigate network activity
